@@ -1,0 +1,61 @@
+{
+  "engine": "V2_Turbo",
+  "top_k": 4,
+  "model_gb": 67.694,
+  "tasks": {
+    "01_hello_world": {
+      "prompt_tokens": 30,
+      "generated_tokens": 40,
+      "prefill_s": 15.27,
+      "prompt_tps": 1.96,
+      "gen_s": 31.98,
+      "gen_tps": 1.22,
+      "decode_vram_hit_pct": 36.1,
+      "decode_ram_hit_pct": 29.6,
+      "decode_prefetch_hit_pct": 25.1,
+      "decode_nvme_miss_pct": 9.1,
+      "output": "Here's a simple Python function that prints \"Hello World\":\n\n```python\ndef print_hello_world():\n    print(\"Hello World\")\n\n# Call the function\nprint_hello_world()\n```\n\nThis function takes"
+    },
+    "02_binary_search": {
+      "prompt_tokens": 41,
+      "generated_tokens": 80,
+      "prefill_s": 15.11,
+      "prompt_tps": 2.71,
+      "gen_s": 67.1,
+      "gen_tps": 1.18,
+      "decode_vram_hit_pct": 36.0,
+      "decode_ram_hit_pct": 23.4,
+      "decode_prefetch_hit_pct": 29.6,
+      "decode_nvme_miss_pct": 11.0,
+      "output": "```python\ndef binary_search(arr: list[int], target: int) -> int:\n    \"\"\"\n    Returns the index of target in arr if found, otherwise returns -1.\n    \"\"\"\n    left, right = 0, len(arr) - 1\n    \n    while left <= right:\n        mid = left + (right - left) // 2\n        if arr[mid] == target"
+    },
+    "03_bug_fix": {
+      "prompt_tokens": 52,
+      "generated_tokens": 70,
+      "prefill_s": 19.03,
+      "prompt_tps": 2.73,
+      "gen_s": 56.9,
+      "gen_tps": 1.21,
+      "decode_vram_hit_pct": 38.3,
+      "decode_ram_hit_pct": 26.4,
+      "decode_prefetch_hit_pct": 26.4,
+      "decode_nvme_miss_pct": 8.9,
+      "output": "The function crashes when `nums` is empty because `len(nums)` returns `0` and division by zero causes a `ZeroDivisionError`. \n\nHere's the fixed version:\n```python\ndef avg(nums):\n    if len(nums) == 0:\n        return 0  # or None, or raise an error - depending on desired behavior"
+    },
+    "04_turkish_explain": {
+      "prompt_tokens": 45,
+      "generated_tokens": 80,
+      "prefill_s": 15.57,
+      "prompt_tps": 2.89,
+      "gen_s": 60.86,
+      "gen_tps": 1.3,
+      "decode_vram_hit_pct": 54.2,
+      "decode_ram_hit_pct": 24.1,
+      "decode_prefetch_hit_pct": 15.6,
+      "decode_nvme_miss_pct": 6.2,
+      "output": "Bir decorator, bir fonksiyonun behavior'una karar veren fonksiyonlara verilen ad. Bu bir fonksiyonun behavior'una karar veren fonksiyonlar decorator olarak kullanılır.\n\n```python\ndef decorator_function(func):\n    def wrapper(*args, **kwargs):\n        print(\"Before the function call\")\n        func(*args"
+    }
+  },
+  "avg_gen_tps": 1.23,
+  "avg_prompt_tps": 2.57
+}

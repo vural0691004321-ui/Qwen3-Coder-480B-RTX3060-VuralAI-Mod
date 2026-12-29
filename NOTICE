@@ -1,0 +1,18 @@
+VuralAI VE8-480B Tensor-OS Engine & Quantized Model Package
+Copyright 2026 VuralAI (https://www.vuralai.com)
+
+Licensed under the PolyForm Noncommercial License 1.0.0 (see LICENSE).
+Commercial use is strictly prohibited without prior written permission from VuralAI.
+For commercial licensing inquiries / Ticari lisans talepleri için: https://www.vuralai.com
+
+------------------------------------------------------------------------
+Third-Party Attributions & Upstream Model Notice
+------------------------------------------------------------------------
+1. Base Model: Qwen3-Coder-480B-A35B-Instruct
+   Source: https://huggingface.co/Qwen/Qwen3-Coder-480B-A35B-Instruct
+   Copyright: Alibaba Cloud / Qwen Team
+   Upstream License: Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0)
+
+2. Mathematical Foundations:
+   - Viazovska E8 optimal 8D sphere-packing lattice root system (240 roots + 16 axes).
+   - Walsh-Hadamard Randomized Transform (FWHT H_256) & Variance-Preserving rescaling.

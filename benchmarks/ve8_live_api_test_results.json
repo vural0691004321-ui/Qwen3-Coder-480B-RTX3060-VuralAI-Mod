@@ -1,0 +1,47 @@
+{
+  "startup_s": 12.27,
+  "health": {
+    "status": "ok",
+    "model": "qwen3-coder-480b-ve8-1bit-v55-ultra",
+    "size_gb": 67.694,
+    "vram_experts": 720,
+    "pinned_experts": 1400,
+    "spec_k": 0
+  },
+  "web_ui_status": 200,
+  "web_ui_bytes": 3425,
+  "req1_lru": {
+    "http": 200,
+    "wall_s": 64.44,
+    "usage": {
+      "prompt_tokens": 84,
+      "completion_tokens": 180,
+      "total_tokens": 264
+    },
+    "perf": {
+      "gen_tps": 3.82,
+      "prompt_tps": 4.81,
+      "vram_hit_pct": 35.8,
+      "ram_hit_pct": 47.1
+    },
+    "exec_ok": false,
+    "exec_note": "no python fence found",
+    "output": "Here's a concise, thread-safe Python LRU Cache implementation:\n\n```python\nimport collections\nimport threading\nfrom typing import Any, Optional, Tuple\n\nclass ThreadSafeLRU:\n    def __init__(self, capacity: int):\n        self.lock = threading.Lock()\n        self.capacity = capacity\n        self.cache: collections.OrderedDict = collections.Ordered- \n        dict()\n\n    def get(self, key: Any, default: Optional[Any] = None) -> Any:\n        with self.lock:\n            if key in self.cache:\n                value = self.cache.pop(key)\n                self.cache[key] = value\n                return value\n            return default\n\n    def put(self, key: Any, value: Any) -> None:\n        with self.lock:\n            if key in self.cache:\n                self.cache.pop(key)\n            elif len(self.cache) >= self.capacity:\n                self"
+  },
+  "req2_multiturn": {
+    "http": 200,
+    "wall_s": 98.83,
+    "usage": {
+      "prompt_tokens": 296,
+      "completion_tokens": 110,
+      "total_tokens": 406
+    },
+    "perf": {
+      "gen_tps": 3.22,
+      "prompt_tps": 4.57,
+      "vram_hit_pct": 29.4,
+      "ram_hit_pct": 52.6
+    },
+    "output": "Here's a 10-line Python test snippet that verifies eviction order and `get` refresh behavior:\n\n```python\ndef test_lru_behavior():\n    cache = ThreadSafeLRU(3)\n    \n    cache.put('a', 1)\n    cache.put('b', 2)\n    cache.put('c', 3)\n    \n    print(cache.get('b'))  # 2 (accessed item)\n    cache.put('d', 4)      # Evicts 'a'\n    \n    print(cache.get('a')) "
+  }
+}

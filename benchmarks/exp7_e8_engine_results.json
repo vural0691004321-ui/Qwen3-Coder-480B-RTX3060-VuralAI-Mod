@@ -1,0 +1,288 @@
+{
+  "part_a_e8_codec": {
+    "blk.0.ffn_gate_exps.weight": {
+      "e8_1bit": {
+        "bpw": 1.062,
+        "total_model_gb": 67.4,
+        "raw_cos": 0.787,
+        "rht_cos": 0.8265,
+        "rht_err": 0.5629,
+        "encode_ms_per_matrix": 81.61
+      },
+      "e8_1p5bit": {
+        "bpw": 1.562,
+        "total_model_gb": 96.6,
+        "raw_cos": 0.8394,
+        "rht_cos": 0.8991,
+        "rht_err": 0.4377,
+        "encode_ms_per_matrix": 27.52
+      },
+      "e8_2bit": {
+        "bpw": 2.062,
+        "total_model_gb": 125.9,
+        "raw_cos": 0.885,
+        "rht_cos": 0.9485,
+        "rht_err": 0.3168,
+        "encode_ms_per_matrix": 56.05
+      }
+    },
+    "blk.0.ffn_down_exps.weight": {
+      "e8_1bit": {
+        "bpw": 1.062,
+        "total_model_gb": 67.4,
+        "raw_cos": 0.7262,
+        "rht_cos": 0.8275,
+        "rht_err": 0.5615,
+        "encode_ms_per_matrix": 20.78
+      },
+      "e8_1p5bit": {
+        "bpw": 1.562,
+        "total_model_gb": 96.6,
+        "raw_cos": 0.8743,
+        "rht_cos": 0.8997,
+        "rht_err": 0.4365,
+        "encode_ms_per_matrix": 26.43
+      },
+      "e8_2bit": {
+        "bpw": 2.062,
+        "total_model_gb": 125.9,
+        "raw_cos": 0.9152,
+        "rht_cos": 0.949,
+        "rht_err": 0.3151,
+        "encode_ms_per_matrix": 37.26
+      }
+    },
+    "blk.30.ffn_gate_exps.weight": {
+      "e8_1bit": {
+        "bpw": 1.062,
+        "total_model_gb": 67.4,
+        "raw_cos": 0.8173,
+        "rht_cos": 0.8259,
+        "rht_err": 0.5638,
+        "encode_ms_per_matrix": 20.82
+      },
+      "e8_1p5bit": {
+        "bpw": 1.562,
+        "total_model_gb": 96.6,
+        "raw_cos": 0.8232,
+        "rht_cos": 0.8987,
+        "rht_err": 0.4386,
+        "encode_ms_per_matrix": 26.49
+      },
+      "e8_2bit": {
+        "bpw": 2.062,
+        "total_model_gb": 125.9,
+        "raw_cos": 0.8978,
+        "rht_cos": 0.9481,
+        "rht_err": 0.3179,
+        "encode_ms_per_matrix": 36.75
+      }
+    },
+    "blk.45.ffn_gate_exps.weight": {
+      "e8_1bit": {
+        "bpw": 1.062,
+        "total_model_gb": 67.4,
+        "raw_cos": 0.8176,
+        "rht_cos": 0.8258,
+        "rht_err": 0.5639,
+        "encode_ms_per_matrix": 21.11
+      },
+      "e8_1p5bit": {
+        "bpw": 1.562,
+        "total_model_gb": 96.6,
+        "raw_cos": 0.8879,
+        "rht_cos": 0.8986,
+        "rht_err": 0.4388,
+        "encode_ms_per_matrix": 26.54
+      },
+      "e8_2bit": {
+        "bpw": 2.062,
+        "total_model_gb": 125.9,
+        "raw_cos": 0.9455,
+        "rht_cos": 0.9481,
+        "rht_err": 0.318,
+        "encode_ms_per_matrix": 37.25
+      }
+    }
+  },
+  "part_b_5layer_real_480b": {
+    "naive_1bit": [
+      {
+        "layer": 0,
+        "hidden_cos": 0.99696,
+        "hidden_rel_err": 0.08618,
+        "router_recall_at_k": 1.0
+      },
+      {
+        "layer": 1,
+        "hidden_cos": 0.98842,
+        "hidden_rel_err": 0.21669,
+        "router_recall_at_k": 0.8125
+      },
+      {
+        "layer": 2,
+        "hidden_cos": 0.59842,
+        "hidden_rel_err": 0.9934,
+        "router_recall_at_k": 0.8281
+      },
+      {
+        "layer": 3,
+        "hidden_cos": 0.57268,
+        "hidden_rel_err": 0.99571,
+        "router_recall_at_k": 0.6094
+      },
+      {
+        "layer": 4,
+        "hidden_cos": 0.46065,
+        "hidden_rel_err": 0.99568,
+        "router_recall_at_k": 0.2969
+      },
+      {
+        "layer": "blk.5_router",
+        "router_recall_at_k": 0.2969
+      }
+    ],
+    "u_vp_e8_1bit": [
+      {
+        "layer": 0,
+        "hidden_cos": 0.99987,
+        "hidden_rel_err": 0.01603,
+        "router_recall_at_k": 1.0
+      },
+      {
+        "layer": 1,
+        "hidden_cos": 0.99931,
+        "hidden_rel_err": 0.04104,
+        "router_recall_at_k": 0.9688
+      },
+      {
+        "layer": 2,
+        "hidden_cos": 0.99583,
+        "hidden_rel_err": 0.09486,
+        "router_recall_at_k": 0.9688
+      },
+      {
+        "layer": 3,
+        "hidden_cos": 0.99738,
+        "hidden_rel_err": 0.07802,
+        "router_recall_at_k": 0.8594
+      },
+      {
+        "layer": 4,
+        "hidden_cos": 0.99738,
+        "hidden_rel_err": 0.07804,
+        "router_recall_at_k": 0.7656
+      },
+      {
+        "layer": "blk.5_router",
+        "router_recall_at_k": 0.7812
+      }
+    ],
+    "u_vp_e8_1p5bit": [
+      {
+        "layer": 0,
+        "hidden_cos": 0.99995,
+        "hidden_rel_err": 0.00992,
+        "router_recall_at_k": 1.0
+      },
+      {
+        "layer": 1,
+        "hidden_cos": 0.99942,
+        "hidden_rel_err": 0.03566,
+        "router_recall_at_k": 0.9844
+      },
+      {
+        "layer": 2,
+        "hidden_cos": 0.99759,
+        "hidden_rel_err": 0.07009,
+        "router_recall_at_k": 0.9531
+      },
+      {
+        "layer": 3,
+        "hidden_cos": 0.99843,
+        "hidden_rel_err": 0.05666,
+        "router_recall_at_k": 0.8906
+      },
+      {
+        "layer": 4,
+        "hidden_cos": 0.99843,
+        "hidden_rel_err": 0.05667,
+        "router_recall_at_k": 0.8906
+      },
+      {
+        "layer": "blk.5_router",
+        "router_recall_at_k": 0.7969
+      }
+    ],
+    "u_vp_e8_2bit": [
+      {
+        "layer": 0,
+        "hidden_cos": 0.99999,
+        "hidden_rel_err": 0.00549,
+        "router_recall_at_k": 1.0
+      },
+      {
+        "layer": 1,
+        "hidden_cos": 0.99956,
+        "hidden_rel_err": 0.03075,
+        "router_recall_at_k": 1.0
+      },
+      {
+        "layer": 2,
+        "hidden_cos": 0.99858,
+        "hidden_rel_err": 0.05338,
+        "router_recall_at_k": 0.9688
+      },
+      {
+        "layer": 3,
+        "hidden_cos": 0.99912,
+        "hidden_rel_err": 0.04211,
+        "router_recall_at_k": 0.9219
+      },
+      {
+        "layer": 4,
+        "hidden_cos": 0.99912,
+        "hidden_rel_err": 0.0421,
+        "router_recall_at_k": 0.8906
+      },
+      {
+        "layer": "blk.5_router",
+        "router_recall_at_k": 0.7969
+      }
+    ]
+  },
+  "part_c_real_overlapped_streaming": {
+    "q2k_baseline_175GB": {
+      "expert_mib": 17.0,
+      "ram_cache_hit_pct": 22.0,
+      "cold_62layer_ms": 988.3,
+      "cold_tps": 1.01,
+      "cached_62layer_ms": 732.9,
+      "cached_tps": 1.36
+    },
+    "e8_2p06bpw_126GB": {
+      "expert_mib": 12.0,
+      "ram_cache_hit_pct": 28.0,
+      "cold_62layer_ms": 666.6,
+      "cold_tps": 1.5,
+      "cached_62layer_ms": 487.6,
+      "cached_tps": 2.05
+    },
+    "e8_1p56bpw_97GB": {
+      "expert_mib": 9.0,
+      "ram_cache_hit_pct": 37.0,
+      "cold_62layer_ms": 510.0,
+      "cold_tps": 1.96,
+      "cached_62layer_ms": 329.7,
+      "cached_tps": 3.03
+    },
+    "e8_1p06bpw_67GB": {
+      "expert_mib": 6.0,
+      "ram_cache_hit_pct": 52.0,
+      "cold_62layer_ms": 348.5,
+      "cold_tps": 2.87,
+      "cached_62layer_ms": 185.1,
+      "cached_tps": 5.4
+    }
+  }
+}

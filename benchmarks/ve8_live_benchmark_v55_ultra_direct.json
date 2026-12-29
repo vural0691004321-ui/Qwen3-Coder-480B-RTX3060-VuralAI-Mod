@@ -1,0 +1,62 @@
+{
+  "engine": "V55_Ultra_Direct",
+  "top_k": 4,
+  "spec_k": 0,
+  "model_gb": 67.694,
+  "tasks": {
+    "01_hello_world": {
+      "prompt_tokens": 30,
+      "generated_tokens": 40,
+      "prefill_s": 9.96,
+      "prompt_tps": 3.01,
+      "gen_s": 10.43,
+      "gen_tps": 3.74,
+      "decode_vram_hit_pct": 38.8,
+      "decode_ram_hit_pct": 32.2,
+      "decode_prefetch_hit_pct": 21.3,
+      "decode_nvme_miss_pct": 7.7,
+      "output": "Here's a simple Python function that prints \"Hello World\":\n\n```python\ndef print_hello_world():\n    print(\"Hello World\")\n\n# Call the function\nprint_hello_world()\n```\n\nThis function takes"
+    },
+    "02_binary_search": {
+      "prompt_tokens": 41,
+      "generated_tokens": 80,
+      "prefill_s": 11.24,
+      "prompt_tps": 3.65,
+      "gen_s": 19.63,
+      "gen_tps": 4.02,
+      "decode_vram_hit_pct": 35.3,
+      "decode_ram_hit_pct": 44.2,
+      "decode_prefetch_hit_pct": 14.5,
+      "decode_nvme_miss_pct": 6.0,
+      "output": "Here's a concise iterative binary search function with type hints and edge-case handling:\n\n```python\nfrom typing import List\n\ndef binary_search(arr: List[int], target: int) -> int:\n    \"\"\"\n    Iterative binary search function.\n    \n    Returns:\n        int - Index of target if found, -1 if target not found\n    \"\"\"\n    left, right = 0, len(arr"
+    },
+    "03_bug_fix": {
+      "prompt_tokens": 52,
+      "generated_tokens": 70,
+      "prefill_s": 14.9,
+      "prompt_tps": 3.49,
+      "gen_s": 15.01,
+      "gen_tps": 4.6,
+      "decode_vram_hit_pct": 35.3,
+      "decode_ram_hit_pct": 51.1,
+      "decode_prefetch_hit_pct": 9.4,
+      "decode_nvme_miss_pct": 4.1,
+      "output": "This function has a bug because it doesn't handle the case where `nums` is empty - when `len(nums)` is 0, you'll get a division by zero error because you're dividing by zero which is undefined.\n\nHere's the fixed version:\n```python\ndef avg(nums):\n    if len(nums) == 0:\n        return"
+    },
+    "04_turkish_explain": {
+      "prompt_tokens": 45,
+      "generated_tokens": 80,
+      "prefill_s": 12.46,
+      "prompt_tps": 3.61,
+      "gen_s": 17.16,
+      "gen_tps": 4.6,
+      "decode_vram_hit_pct": 49.1,
+      "decode_ram_hit_pct": 43.8,
+      "decode_prefetch_hit_pct": 4.9,
+      "decode_nvme_miss_pct": 2.2,
+      "output": "Dekoratör, başka fonksiyonlara ilizaretler ekleyerek onları değiştiren veya genişek fonksiyonlara izin veren bir tekniktir.\n\nDekoratörler, fonksiyonların çalışması ve genişek davranışları için gerekli verileri eklememı şifreleme"
+    }
+  },
+  "avg_gen_tps": 4.24,
+  "avg_prompt_tps": 3.44
+}

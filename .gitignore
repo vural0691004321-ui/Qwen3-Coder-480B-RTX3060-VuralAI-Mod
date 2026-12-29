@@ -1,0 +1,20 @@
+# Model weights & large binary artifacts (hosted on Hugging Face)
+*.ve8
+*.gguf
+*.pt
+*.pth
+*.bin
+*.safetensors
+ve8_480b_1bit/
+qwen3_480b_q2k/
+hf_staging/
+
+# Python / OS artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.log
+.DS_Store
+Thumbs.db

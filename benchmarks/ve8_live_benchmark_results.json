@@ -1,0 +1,60 @@
+{
+  "top_k": 4,
+  "model_gb": 67.694,
+  "tasks": {
+    "01_hello_world": {
+      "prompt_tokens": 30,
+      "generated_tokens": 40,
+      "prefill_s": 15.44,
+      "prompt_tps": 1.94,
+      "gen_s": 81.73,
+      "gen_tps": 0.48,
+      "decode_vram_hit_pct": 37.1,
+      "decode_ram_hit_pct": 30.4,
+      "decode_prefetch_hit_pct": 24.4,
+      "decode_nvme_miss_pct": 8.1,
+      "output": "Here's a simple Python function that prints \"Hello World\":\n\n```python\ndef print_hello_world():\n    print(\"Hello World\")\n\n# Call the function\nprint_hello_world()\n```\n\nThis function takes"
+    },
+    "02_binary_search": {
+      "prompt_tokens": 41,
+      "generated_tokens": 80,
+      "prefill_s": 16.21,
+      "prompt_tps": 2.53,
+      "gen_s": 168.97,
+      "gen_tps": 0.47,
+      "decode_vram_hit_pct": 37.4,
+      "decode_ram_hit_pct": 33.7,
+      "decode_prefetch_hit_pct": 20.7,
+      "decode_nvme_miss_pct": 8.3,
+      "output": "```python\ndef binary_search(arr: list[int], target: int) -> int:\n    \"\"\"\n    Returns the index of target in arr if found, -1 otherwise.\n    \"\"\"\n    left, right = 0, len(arr) - 1\n    \n    while left <= right:\n        mid = left + (right - left) // 2\n        if arr[mid] == target:\n"
+    },
+    "03_bug_fix": {
+      "prompt_tokens": 52,
+      "generated_tokens": 70,
+      "prefill_s": 20.25,
+      "prompt_tps": 2.57,
+      "gen_s": 146.31,
+      "gen_tps": 0.47,
+      "decode_vram_hit_pct": 35.7,
+      "decode_ram_hit_pct": 31.5,
+      "decode_prefetch_hit_pct": 24.1,
+      "decode_nvme_miss_pct": 8.7,
+      "output": "This function crashes when `nums` is empty because `len(nums)` returns 0 and division by zero causes a `ZeroDivisionError`. \n\nHere's the fixed version:\n```python\ndef avg(nums):\n    if len(nums) == 0:\n        return 0  # or handle empty lists as needed\n    return sum(nums) /"
+    },
+    "04_turkish_explain": {
+      "prompt_tokens": 45,
+      "generated_tokens": 80,
+      "prefill_s": 16.97,
+      "prompt_tps": 2.65,
+      "gen_s": 162.07,
+      "gen_tps": 0.49,
+      "decode_vram_hit_pct": 55.4,
+      "decode_ram_hit_pct": 26.9,
+      "decode_prefetch_hit_pct": 12.4,
+      "decode_nvme_miss_pct": 5.2,
+      "output": "Bir decorator, bir fonksiyonun üzerine işaret veren ve fonksiyonun davranışını değiştiren bir Python constructtır. Bir örnek daha aşağıda verildi:\n\n```python\ndef selam(func): \n    def wrapper():\n        print(\"Hadi bir tane selam\")\n        func()\n        print(\"Hadi bir tane selam\")\n    return wrapper"
+    }
+  },
+  "avg_gen_tps": 0.48,
+  "avg_prompt_tps": 2.42
+}
